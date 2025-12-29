@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2026CashSteam</title>
+    <link
+      rel="icon"
+      type="image/jpeg"
+      href="image(1)(1)1.jpg"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        background: #ffffff;
+        color: #111827;
+      }
+
+      .card {
+        text-align: center;
+        padding: 40px 32px;
+        border-radius: 24px;
+        background: linear-gradient(145deg, #ffffff, #f3f4f6);
+        box-shadow:
+          0 18px 40px rgba(15, 23, 42, 0.15),
+          0 0 0 1px rgba(148, 163, 184, 0.4),
+          0 1px 0 #ffffff inset;
+        border: 1px solid rgba(148, 163, 184, 0.6);
+        max-width: 520px;
+        width: 100%;
+      }
+
+      .logo-text {
+        font-size: 40px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        color: #000000;
+        margin-bottom: 8px;
+        animation: floatPulse 4s ease-in-out infinite;
+        text-shadow:
+          0 2px 0 #d1d5db,
+          0 4px 10px rgba(15, 23, 42, 0.3);
+      }
+
+      @keyframes floatPulse {
+        0% {
+          transform: translateY(0);
+          opacity: 0.7;
+        }
+        50% {
+          transform: translateY(-4px);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(0);
+          opacity: 0.7;
+        }
+      }
+
+      .subtitle {
+        font-size: 16px;
+        color: #4b5563;
+        margin-bottom: 28px;
+        text-shadow: 0 1px 0 #e5e7eb;
+      }
+
+      .subtitle span {
+        color: #f59e0b;
+        font-weight: 600;
+        display: block;
+        margin-top: 10px;
+      }
+
+      .links {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      .link-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 18px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none;
+        color: #111827;
+        border: 1px solid rgba(156, 163, 175, 0.8);
+        background: #f9fafb;
+        transition: background 0.18s ease, transform 0.12s ease,
+          box-shadow 0.18s ease, border-color 0.18s ease;
+      }
+
+      .link-btn:hover {
+        background: #eff6ff;
+        border-color: #60a5fa;
+        box-shadow: 0 10px 24px rgba(37, 99, 235, 0.18);
+        transform: translateY(-1px);
+      }
+
+      .link-btn.twitter {
+        border-color: #38bdf8;
+      }
+
+      .link-btn.github {
+        border-color: #9ca3af;
+      }
+
+      .link-icon {
+        font-size: 16px;
+      }
+
+      @media (max-width: 480px) {
+        .card {
+          margin: 0 16px;
+          padding: 28px 20px;
+        }
+
+        .logo-text {
+          font-size: 30px;
+        }
+
+        .subtitle {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="logo-text">2026CashSteam</div>
+      <p class="subtitle">
+        Holding $1 Cash = Getting all Mems<br />
+        <span>$CASH</span>
+      </p>
+      <div class="links">
+        <a
+          class="link-btn twitter"
+          href="https://x.com/2026Cash"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="link-icon">𝕏</span>
+          <span>Twitter / X</span>
+        </a>
+        <a
+          class="link-btn github"
+          href="https://github.com/2026cashstream/Memecash"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="link-icon">{"{}"}</span>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </main>
+  </body>
+</html>
+
+
